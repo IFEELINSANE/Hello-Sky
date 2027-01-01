@@ -1,0 +1,47 @@
+# Private local state and credentials
+/data/
+/models/
+/logs/
+/backups/
+/secrets/
+/notes/
+*.db*
+*.sqlite*
+*.log
+.env*
+*.pem
+*.pfx
+*.key
+*.bin
+*credentials*.json
+*secret*.json
+MEMORY.md
+# Personal media and local recordings
+*.gif
+*.png
+*.jpeg
+*.jpg
+*.webp
+*.ico
+*.mp4
+*.wav
+*.glb
+*.rar
+*.zip
+!/assets/Interface.zip
+/assets/*
+!/assets/Interface.zip
+# Build outputs
+/app/
+**/bin/
+**/obj/
+.vs/
+.vscode/
+*.exe
+*.dll
+*.pdb
+*.user
+*.suo
+*.lnk
+Thumbs.db
+Desktop.ini
